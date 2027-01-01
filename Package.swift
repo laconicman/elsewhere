@@ -40,7 +40,7 @@ let package = Package(
         // The official MCP Swift SDK (product `MCP`), for `serve`; linked only into
         // ElsewhereMCP. Pinned to a minor, as devin-kick pins it: pre-1.0, a minor bump
         // may break. 0.12.1 is the latest release (2026-05-07).
-        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", .upToNextMinor(from: "0.12.1")),
+        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", .upToNextMinor(from: "1.0.0")),
         // DocC catalog rendering via `swift package generate-documentation`.
         .package(url: "https://github.com/swiftlang/swift-docc-plugin", from: "1.4.0"),
     ],
